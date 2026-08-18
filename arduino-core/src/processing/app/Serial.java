@@ -312,6 +312,6 @@ public class Serial implements SerialPortEventListener {
    */
   private static void errorMessage(String where, Throwable e) {
     System.err.println(format(tr("Error inside Serial.{0}()"), where));
-    e.printStackTrace();
+    
   }
 }
