@@ -127,7 +127,7 @@ public class MessageSiphon implements Runnable {
         //System.err.println("MessageSiphon err " + e);
         //e.printStackTrace();
       } else {
-        e.printStackTrace();
+        
       }
     } finally {
       thread = null;
